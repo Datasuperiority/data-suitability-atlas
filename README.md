@@ -4,11 +4,17 @@
 
 **Datasuperiority · Free community evaluation · v0.3.1**
 
+[Project presentation](PRESENTATION.md) · [Run the examples](#start-here) · [Scoring rules](SCORING.md) · [Give feedback](FEEDBACK.md)
+
 High-quality data still has to be the right data for the task. Data Suitability Atlas helps engineers and researchers evaluate candidate datasets against a declared business or research question, with visible evidence, explicit decision rules and reproducible reports.
 
 **A high percentage cannot override a mandatory failure. Unresolved evidence remains visible.**
 
 Across seven evaluation dimensions, the project connects the intended use to checks for data scope, missingness, domain and temporal fit, licensing evidence, provenance, structural and relational quality, and unit consistency. Seven synthetic workflows make the behaviour executable and inspectable.
+
+For **data engineers**, this means exposing missing fields, broken joins and inconsistent units before data enters a workflow. For **ML engineers**, it means checking declared feature availability and task fit before training. For **researchers**, it means inspecting assumptions, evidence and decision rules that another reviewer can reproduce and challenge.
+
+The contribution is the connection: **a stated purpose → supplied evidence → inspectable checks → an explained decision**. The project makes that chain visible in source code and generated HTML/JSON reports. It does not claim that individual data-quality checks are new or exclusive to Datasuperiority.
 
 | Decision | Meaning |
 |---|---|
@@ -20,15 +26,21 @@ This is a free community evaluation release for learning, testing and optional f
 
 ## Start here
 
-For the latest source audit and one-command release workflow, read `AUDIT.md` and `RELEASE.md`. The complete ZIP includes a plain-text `AUDIT-SOURCE.txt` for tools that cannot inspect archive members.
-
-Python 3.10+; zero runtime dependencies. No paid AI API, account or subscription is required. Extract this folder. On Windows with Python installed, double-click **run-demo.bat**. Or open a terminal in this folder:
+Python 3.10+; zero runtime dependencies. The included examples run offline and require no paid AI API, account or subscription.
 
 ```sh
+git clone https://github.com/Datasuperiority/data-suitability-atlas.git
+cd data-suitability-atlas
 python -m atlas benchmarks
 ```
 
-Open `output/benchmarks/index.html`. Seven standalone synthetic workflows and 21 candidate evaluations include linked HTML and JSON reports. Run `python -m atlas demo` for the original Dutch inventory pilot and replay ZIP. All teaching data is deliberately tiny; it does not validate real-world model performance.
+Open `output/benchmarks/index.html` in your browser. The overview links seven standalone synthetic workflows and 21 candidate evaluations, with HTML and JSON reports. On systems where Python is named `python3`, use that command instead of `python`.
+
+You can also use GitHub's **Code → Download ZIP**, extract the folder and run the same benchmark command inside it. On Windows with Python installed, **run-demo.bat** runs the original inventory pilot. `python -m atlas demo` runs that pilot and creates a replay ZIP on any supported platform. All teaching data is deliberately tiny; it does not validate real-world model performance.
+
+To review the project, inspect a challenge report alongside its baseline, change a requirement in a copied scenario, and rerun the evaluation. Share a reproducible finding through [GitHub Issues](https://github.com/Datasuperiority/data-suitability-atlas/issues), following the [feedback guide](FEEDBACK.md).
+
+For the source audit and one-command release workflow, read [AUDIT.md](AUDIT.md) and [RELEASE.md](RELEASE.md). The release builder creates a complete ZIP with a plain-text `AUDIT-SOURCE.txt` for tools that cannot inspect archive members; GitHub's source ZIP contains the source tree only.
 
 ## The seven connected capabilities
 

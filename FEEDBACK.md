@@ -2,7 +2,7 @@
 
 This version is free for evaluation under EVALUATION-LICENSE.md. Feedback is optional and is not collected automatically. Datasuperiority intends to use audience feedback to improve this project and inform ongoing DATA and AI project development. No specific implementation or response time is promised.
 
-When a public repository is available, use its confirmed feedback channel. For this private evaluation, send feedback in the conversation where the package was supplied. No public issue URL or support email is invented here.
+For non-sensitive bugs, questions and suggestions, use [GitHub Issues](https://github.com/Datasuperiority/data-suitability-atlas/issues). Reading the public repository requires no invitation; submitting an issue requires a GitHub account.
 
 Useful report:
 
@@ -14,8 +14,3 @@ Useful report:
 6. Suggested improvement and why it matters.
 
 Do not submit personal data, secrets, customer files, confidential business information or material you cannot lawfully share. Reports and replay bundles can contain complete source data; inspect before sending. Do not post exploitable vulnerabilities publicly. Request a private reporting route first. No warranty or support obligation is created by submitting feedback.
-
-
-## GitHub feedback
-
-For non-sensitive bugs and suggestions, open an issue at https://github.com/Datasuperiority/data-suitability-atlas/issues with the engine version, expected/actual behaviour and a small synthetic example. Never include secrets, personal data or confidential source datasets.
