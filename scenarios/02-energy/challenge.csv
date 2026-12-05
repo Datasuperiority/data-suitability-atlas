@@ -1,0 +1,4 @@
+record_id,event_date,available_date,prediction_date,consumption,building,measurement_unit
+1,2026-11-01,2026-11-01,2026-12-02,10,office,MWh
+2,2026-11-16,2026-11-16,2026-12-02,11,warehouse,kWh
+3,2026-12-01,2026-12-01,2026-12-02,12,office,kWh

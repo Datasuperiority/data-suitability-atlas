@@ -1,0 +1,60 @@
+[
+  {
+    "title": "Candidate A \u2014 documented miniature dataset",
+    "description": "Fictional inventory demand forecasting teaching data",
+    "tags": [
+      "inventory",
+      "forecasting"
+    ],
+    "industry": "wholesale",
+    "population": "Dutch B2B wholesalers",
+    "geographies": [
+      "NL"
+    ],
+    "publisher": "Datasuperiority synthetic fixtures",
+    "source": "Bundled fictional fixture; no real businesses",
+    "collection_method": "Manually constructed teaching records",
+    "transformations": "None",
+    "license": "CC0-1.0",
+    "license_evidence": "Fictional permission scenario for testing only",
+    "restrictions": [],
+    "units": {
+      "quantity": "units"
+    },
+    "scope": "full",
+    "csv": "data/complete.csv",
+    "id": "candidate-complete",
+    "tables": {
+      "segments": "data/segments.csv"
+    }
+  },
+  {
+    "title": "Candidate B \u2014 stale and defective",
+    "description": "Fictional inventory demand forecasting teaching data",
+    "tags": [
+      "inventory",
+      "forecasting"
+    ],
+    "industry": "wholesale",
+    "population": "Dutch B2B wholesalers",
+    "geographies": [
+      "NL"
+    ],
+    "publisher": "Datasuperiority synthetic fixtures",
+    "source": "Bundled fictional fixture; no real businesses",
+    "collection_method": "Manually constructed teaching records",
+    "transformations": "None",
+    "license": "CC0-1.0",
+    "license_evidence": "Fictional permission scenario for testing only",
+    "restrictions": [],
+    "units": {
+      "quantity": "units"
+    },
+    "scope": "full",
+    "csv": "data/flawed.csv",
+    "id": "candidate-flawed",
+    "tables": {
+      "segments": "data/segments.csv"
+    }
+  }
+]

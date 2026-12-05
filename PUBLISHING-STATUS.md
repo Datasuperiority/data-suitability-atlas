@@ -1,0 +1,7 @@
+# Public community evaluation
+
+Datasuperiority shares Data Suitability Atlas as a public source-available project for free internal evaluation, testing and education. See LICENSE and EVALUATION-LICENSE.md for permissions, and DISCLAIMER.md for limitations. GitHub platform viewing and forking rights are preserved. This is not an open-source licence grant.
+
+The implementation is the tested v0.3.1 engine. The README and launch message describe the contribution without claims of market exclusivity, legal clearance, production readiness or error-free operation.
+
+Source files and fixtures belong in this repository. Generated HTML/JSON reports, the audit text export and replay/release ZIPs are excluded by .gitignore and belong in release downloads. Rebuild the complete evaluation ZIP with python scripts/build_release.py.

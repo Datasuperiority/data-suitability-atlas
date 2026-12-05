@@ -1,0 +1,79 @@
+[
+  {
+    "id": "baseline",
+    "title": "Building energy baseline comparison — complete synthetic baseline",
+    "description": "Mixed energy units distort building comparisons.",
+    "industry": "energy",
+    "population": "German commercial meter readings",
+    "geographies": [
+      "DE"
+    ],
+    "publisher": "Datasuperiority synthetic fixtures",
+    "source": "Locally constructed fictional records; not an external catalogue",
+    "collection_method": "Deterministic teaching fixture",
+    "transformations": "None; generated directly",
+    "license": "CC0-1.0",
+    "license_evidence": "Fictional licence assertion for evaluator testing; actual distribution governed by repository terms",
+    "restrictions": [],
+    "units": {
+      "consumption": "kWh"
+    },
+    "scope": "full",
+    "csv": "baseline.csv",
+    "tables": {
+      "reference": "reference.csv"
+    }
+  },
+  {
+    "id": "challenge",
+    "title": "Building energy baseline comparison — unit challenge",
+    "description": "Mixed energy units distort building comparisons.",
+    "industry": "energy",
+    "population": "German commercial meter readings",
+    "geographies": [
+      "DE"
+    ],
+    "publisher": "Datasuperiority synthetic fixtures",
+    "source": "Locally constructed fictional records; not an external catalogue",
+    "collection_method": "Deterministic teaching fixture",
+    "transformations": "None; generated directly",
+    "license": "CC0-1.0",
+    "license_evidence": "Fictional licence assertion for evaluator testing; actual distribution governed by repository terms",
+    "restrictions": [],
+    "units": {
+      "consumption": "kWh"
+    },
+    "scope": "full",
+    "csv": "challenge.csv",
+    "tables": {
+      "reference": "reference.csv"
+    }
+  },
+  {
+    "id": "unverified",
+    "title": "Building energy baseline comparison — sample with unresolved reuse",
+    "description": "Mixed energy units distort building comparisons.",
+    "industry": "energy",
+    "population": "German commercial meter readings",
+    "geographies": [
+      "DE"
+    ],
+    "publisher": "Datasuperiority synthetic fixtures",
+    "source": "Locally constructed fictional records; not an external catalogue",
+    "collection_method": "Deterministic teaching fixture",
+    "transformations": "None; generated directly",
+    "license": "CC0-1.0",
+    "license_evidence": "Fictional licence assertion for evaluator testing; actual distribution governed by repository terms",
+    "restrictions": [
+      "Terms need human review"
+    ],
+    "units": {
+      "consumption": "kWh"
+    },
+    "scope": "sample",
+    "csv": "baseline.csv",
+    "tables": {
+      "reference": "reference.csv"
+    }
+  }
+]

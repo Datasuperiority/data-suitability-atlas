@@ -1,0 +1,13 @@
+{
+  "baseline": {
+    "status": "meets_declared_checks"
+  },
+  "challenge": {
+    "status": "excluded",
+    "check": "quality.relationship.0",
+    "check_status": "fail"
+  },
+  "unverified": {
+    "status": "review_required"
+  }
+}

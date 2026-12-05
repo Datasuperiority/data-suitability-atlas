@@ -1,0 +1,10 @@
+{
+  "dataset_id": "candidate-sample",
+  "reviewer": "Example reviewer \u2014 fictional exercise",
+  "reviewed_at": "2026-12-05",
+  "reason": "Added collection-method evidence; sample status remains unchanged.",
+  "evidence_reference": "LEARNING.md exercise; fictional evidence only",
+  "changes": {
+    "collection_method": "Manually constructed teaching records"
+  }
+}

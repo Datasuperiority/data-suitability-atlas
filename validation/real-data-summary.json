@@ -1,0 +1,61 @@
+{
+  "date": "2026-12-05",
+  "source": {
+    "title": "Public Transportation Corridor",
+    "publisher": {
+      "id": "0ec4257a-c410-4840-a702-08e351f6781c",
+      "name": "galway-city-council",
+      "title": "Galway City Council",
+      "type": "organization",
+      "description": "Galway City Council is the authority responsible for local government in Galway City.",
+      "image_url": "2026-09-29-132859.243764gcc.png",
+      "created": "2018-03-05T11:25:15.919441",
+      "is_organization": true,
+      "approval_status": "approved",
+      "state": "active"
+    },
+    "license": "CC-BY-4.0",
+    "source": "https://galway-city-council-opendata-galwaycityco.hub.arcgis.com/api/download/v1/items/42c6e08ad2c8482394291c3bc396e092/csv?layers=13"
+  },
+  "bytes": 107,
+  "sha256": "92272795dc9d8faa6b08428cf6b5909a78be3956786ebcefb654d18ac4a0a962",
+  "observed_rows": 2,
+  "profile": {
+    "rows": 2,
+    "scope": "unknown",
+    "sha256": "92272795dc9d8faa6b08428cf6b5909a78be3956786ebcefb654d18ac4a0a962",
+    "missing_columns": [],
+    "missing_cells": 1,
+    "missing_by_field": {
+      "OBJECTID": 0,
+      "Descriptio": 1,
+      "Shape__Length": 0
+    },
+    "invalid_cells": 0,
+    "invalid_by_field": {
+      "OBJECTID": 0,
+      "Descriptio": 0,
+      "Shape__Length": 0
+    },
+    "duplicates": 0,
+    "missing_rate": 0.16666666666666666,
+    "duplicate_rate": 0.0,
+    "leakage_rows": 0,
+    "date_errors": 0,
+    "observed_start": null,
+    "observed_end": null,
+    "missing_groups": []
+  },
+  "status": "excluded",
+  "unknowns": [
+    "data.scope",
+    "fit.geography",
+    "fit.industry",
+    "fit.population",
+    "license.evidence",
+    "license.restrictions",
+    "provenance.collection_method",
+    "provenance.transformations"
+  ],
+  "note": "Independent public CSV smoke test only, not a B2B forecasting validation. Original dataset not redistributed in release archive."
+}

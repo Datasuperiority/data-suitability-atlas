@@ -1,0 +1,13 @@
+{
+  "baseline": {
+    "status": "meets_declared_checks"
+  },
+  "challenge": {
+    "status": "excluded",
+    "check": "unit_values.consumption",
+    "check_status": "fail"
+  },
+  "unverified": {
+    "status": "review_required"
+  }
+}

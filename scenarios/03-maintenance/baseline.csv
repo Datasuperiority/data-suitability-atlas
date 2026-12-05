@@ -1,0 +1,4 @@
+record_id,event_date,available_date,prediction_date,vibration,machine,measurement_unit
+1,2026-11-01,2026-11-01,2026-12-02,10,press,mm/s
+2,2026-11-16,2026-11-16,2026-12-02,11,lathe,mm/s
+3,2026-12-01,2026-12-01,2026-12-02,12,press,mm/s

@@ -1,0 +1,60 @@
+{
+  "question": "Machine maintenance signal selection — which candidate meets the declared brief?",
+  "industry": "manufacturing",
+  "geography": "BE",
+  "population": "Belgian factory sensor readings",
+  "as_of": "2026-12-05",
+  "period_start": "2026-11-01",
+  "period_end": "2026-12-01",
+  "max_age_days": 7,
+  "max_gap_days": 15,
+  "fields": {
+    "record_id": {
+      "type": "string"
+    },
+    "event_date": {
+      "type": "date"
+    },
+    "available_date": {
+      "type": "date"
+    },
+    "prediction_date": {
+      "type": "date"
+    },
+    "vibration": {
+      "type": "number",
+      "min": 0,
+      "unit": "mm/s",
+      "unit_field": "measurement_unit",
+      "max_missing_rate": 0
+    },
+    "machine": {
+      "type": "string"
+    }
+  },
+  "primary_key": "record_id",
+  "date_field": "event_date",
+  "available_field": "available_date",
+  "prediction_field": "prediction_date",
+  "group_field": "machine",
+  "required_groups": [
+    "press",
+    "lathe"
+  ],
+  "min_group_counts": {
+    "press": 1,
+    "lathe": 1
+  },
+  "allowed_licenses": [
+    "CC0-1.0"
+  ],
+  "max_missing_rate": 0,
+  "max_duplicate_rate": 0,
+  "foreign_keys": [
+    {
+      "field": "machine",
+      "table": "reference",
+      "reference_field": "machine"
+    }
+  ]
+}

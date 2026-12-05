@@ -1,0 +1,4 @@
+record_id,event_date,available_date,prediction_date,quantity,segment,quantity_unit
+1,2026-11-01,2026-11-02,2026-11-03,100,industrial,units
+2,2026-11-15,2026-11-16,2026-11-17,120,retail,units
+3,2026-12-01,2026-12-02,2026-12-03,110,industrial,units

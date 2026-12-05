@@ -1,0 +1,60 @@
+{
+  "question": "ML training feature availability — which candidate meets the declared brief?",
+  "industry": "machine learning",
+  "geography": "EU",
+  "population": "Synthetic customer support prediction features",
+  "as_of": "2026-12-05",
+  "period_start": "2026-11-01",
+  "period_end": "2026-12-01",
+  "max_age_days": 7,
+  "max_gap_days": 15,
+  "fields": {
+    "record_id": {
+      "type": "string"
+    },
+    "event_date": {
+      "type": "date"
+    },
+    "available_date": {
+      "type": "date"
+    },
+    "prediction_date": {
+      "type": "date"
+    },
+    "response_time": {
+      "type": "number",
+      "min": 0,
+      "unit": "seconds",
+      "unit_field": "measurement_unit",
+      "max_missing_rate": 0
+    },
+    "queue": {
+      "type": "string"
+    }
+  },
+  "primary_key": "record_id",
+  "date_field": "event_date",
+  "available_field": "available_date",
+  "prediction_field": "prediction_date",
+  "group_field": "queue",
+  "required_groups": [
+    "billing",
+    "technical"
+  ],
+  "min_group_counts": {
+    "billing": 1,
+    "technical": 1
+  },
+  "allowed_licenses": [
+    "CC0-1.0"
+  ],
+  "max_missing_rate": 0,
+  "max_duplicate_rate": 0,
+  "foreign_keys": [
+    {
+      "field": "queue",
+      "table": "reference",
+      "reference_field": "queue"
+    }
+  ]
+}

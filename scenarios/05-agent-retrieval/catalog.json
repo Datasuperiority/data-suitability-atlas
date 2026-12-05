@@ -1,0 +1,78 @@
+[
+  {
+    "id": "baseline",
+    "title": "AI agent retrieval corpus selection — complete synthetic baseline",
+    "description": "Incomplete transformation evidence prevents tracing agent knowledge.",
+    "industry": "enterprise AI",
+    "population": "Synthetic enterprise document snapshots",
+    "geographies": [
+      "EU"
+    ],
+    "publisher": "Datasuperiority synthetic fixtures",
+    "source": "Locally constructed fictional records; not an external catalogue",
+    "collection_method": "Deterministic teaching fixture",
+    "transformations": "None; generated directly",
+    "license": "CC0-1.0",
+    "license_evidence": "Fictional licence assertion for evaluator testing; actual distribution governed by repository terms",
+    "restrictions": [],
+    "units": {
+      "length": "tokens"
+    },
+    "scope": "full",
+    "csv": "baseline.csv",
+    "tables": {
+      "reference": "reference.csv"
+    }
+  },
+  {
+    "id": "challenge",
+    "title": "AI agent retrieval corpus selection — lineage challenge",
+    "description": "Incomplete transformation evidence prevents tracing agent knowledge.",
+    "industry": "enterprise AI",
+    "population": "Synthetic enterprise document snapshots",
+    "geographies": [
+      "EU"
+    ],
+    "publisher": "Datasuperiority synthetic fixtures",
+    "source": "Locally constructed fictional records; not an external catalogue",
+    "collection_method": "Deterministic teaching fixture",
+    "license": "CC0-1.0",
+    "license_evidence": "Fictional licence assertion for evaluator testing; actual distribution governed by repository terms",
+    "restrictions": [],
+    "units": {
+      "length": "tokens"
+    },
+    "scope": "full",
+    "csv": "challenge.csv",
+    "tables": {
+      "reference": "reference.csv"
+    }
+  },
+  {
+    "id": "unverified",
+    "title": "AI agent retrieval corpus selection — sample with unresolved reuse",
+    "description": "Incomplete transformation evidence prevents tracing agent knowledge.",
+    "industry": "enterprise AI",
+    "population": "Synthetic enterprise document snapshots",
+    "geographies": [
+      "EU"
+    ],
+    "publisher": "Datasuperiority synthetic fixtures",
+    "source": "Locally constructed fictional records; not an external catalogue",
+    "collection_method": "Deterministic teaching fixture",
+    "transformations": "None; generated directly",
+    "license": "CC0-1.0",
+    "license_evidence": "Fictional licence assertion for evaluator testing; actual distribution governed by repository terms",
+    "restrictions": [
+      "Terms need human review"
+    ],
+    "units": {
+      "length": "tokens"
+    },
+    "scope": "sample",
+    "csv": "baseline.csv",
+    "tables": {
+      "reference": "reference.csv"
+    }
+  }
+]

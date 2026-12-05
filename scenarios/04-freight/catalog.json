@@ -1,0 +1,79 @@
+[
+  {
+    "id": "baseline",
+    "title": "Freight transit benchmark selection — complete synthetic baseline",
+    "description": "Stale events fail the monitoring window despite valid structure.",
+    "industry": "logistics",
+    "population": "French carrier delivery records",
+    "geographies": [
+      "FR"
+    ],
+    "publisher": "Datasuperiority synthetic fixtures",
+    "source": "Locally constructed fictional records; not an external catalogue",
+    "collection_method": "Deterministic teaching fixture",
+    "transformations": "None; generated directly",
+    "license": "CC0-1.0",
+    "license_evidence": "Fictional licence assertion for evaluator testing; actual distribution governed by repository terms",
+    "restrictions": [],
+    "units": {
+      "transit": "hours"
+    },
+    "scope": "full",
+    "csv": "baseline.csv",
+    "tables": {
+      "reference": "reference.csv"
+    }
+  },
+  {
+    "id": "challenge",
+    "title": "Freight transit benchmark selection — stale challenge",
+    "description": "Stale events fail the monitoring window despite valid structure.",
+    "industry": "logistics",
+    "population": "French carrier delivery records",
+    "geographies": [
+      "FR"
+    ],
+    "publisher": "Datasuperiority synthetic fixtures",
+    "source": "Locally constructed fictional records; not an external catalogue",
+    "collection_method": "Deterministic teaching fixture",
+    "transformations": "None; generated directly",
+    "license": "CC0-1.0",
+    "license_evidence": "Fictional licence assertion for evaluator testing; actual distribution governed by repository terms",
+    "restrictions": [],
+    "units": {
+      "transit": "hours"
+    },
+    "scope": "full",
+    "csv": "challenge.csv",
+    "tables": {
+      "reference": "reference.csv"
+    }
+  },
+  {
+    "id": "unverified",
+    "title": "Freight transit benchmark selection — sample with unresolved reuse",
+    "description": "Stale events fail the monitoring window despite valid structure.",
+    "industry": "logistics",
+    "population": "French carrier delivery records",
+    "geographies": [
+      "FR"
+    ],
+    "publisher": "Datasuperiority synthetic fixtures",
+    "source": "Locally constructed fictional records; not an external catalogue",
+    "collection_method": "Deterministic teaching fixture",
+    "transformations": "None; generated directly",
+    "license": "CC0-1.0",
+    "license_evidence": "Fictional licence assertion for evaluator testing; actual distribution governed by repository terms",
+    "restrictions": [
+      "Terms need human review"
+    ],
+    "units": {
+      "transit": "hours"
+    },
+    "scope": "sample",
+    "csv": "baseline.csv",
+    "tables": {
+      "reference": "reference.csv"
+    }
+  }
+]

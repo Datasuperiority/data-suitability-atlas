@@ -1,0 +1,79 @@
+[
+  {
+    "id": "baseline",
+    "title": "ML training feature availability — complete synthetic baseline",
+    "description": "Features recorded after prediction time leak future information.",
+    "industry": "machine learning",
+    "population": "Synthetic customer support prediction features",
+    "geographies": [
+      "EU"
+    ],
+    "publisher": "Datasuperiority synthetic fixtures",
+    "source": "Locally constructed fictional records; not an external catalogue",
+    "collection_method": "Deterministic teaching fixture",
+    "transformations": "None; generated directly",
+    "license": "CC0-1.0",
+    "license_evidence": "Fictional licence assertion for evaluator testing; actual distribution governed by repository terms",
+    "restrictions": [],
+    "units": {
+      "response_time": "seconds"
+    },
+    "scope": "full",
+    "csv": "baseline.csv",
+    "tables": {
+      "reference": "reference.csv"
+    }
+  },
+  {
+    "id": "challenge",
+    "title": "ML training feature availability — leakage challenge",
+    "description": "Features recorded after prediction time leak future information.",
+    "industry": "machine learning",
+    "population": "Synthetic customer support prediction features",
+    "geographies": [
+      "EU"
+    ],
+    "publisher": "Datasuperiority synthetic fixtures",
+    "source": "Locally constructed fictional records; not an external catalogue",
+    "collection_method": "Deterministic teaching fixture",
+    "transformations": "None; generated directly",
+    "license": "CC0-1.0",
+    "license_evidence": "Fictional licence assertion for evaluator testing; actual distribution governed by repository terms",
+    "restrictions": [],
+    "units": {
+      "response_time": "seconds"
+    },
+    "scope": "full",
+    "csv": "challenge.csv",
+    "tables": {
+      "reference": "reference.csv"
+    }
+  },
+  {
+    "id": "unverified",
+    "title": "ML training feature availability — sample with unresolved reuse",
+    "description": "Features recorded after prediction time leak future information.",
+    "industry": "machine learning",
+    "population": "Synthetic customer support prediction features",
+    "geographies": [
+      "EU"
+    ],
+    "publisher": "Datasuperiority synthetic fixtures",
+    "source": "Locally constructed fictional records; not an external catalogue",
+    "collection_method": "Deterministic teaching fixture",
+    "transformations": "None; generated directly",
+    "license": "CC0-1.0",
+    "license_evidence": "Fictional licence assertion for evaluator testing; actual distribution governed by repository terms",
+    "restrictions": [
+      "Terms need human review"
+    ],
+    "units": {
+      "response_time": "seconds"
+    },
+    "scope": "sample",
+    "csv": "baseline.csv",
+    "tables": {
+      "reference": "reference.csv"
+    }
+  }
+]

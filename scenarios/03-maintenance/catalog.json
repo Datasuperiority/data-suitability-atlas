@@ -1,0 +1,79 @@
+[
+  {
+    "id": "baseline",
+    "title": "Machine maintenance signal selection — complete synthetic baseline",
+    "description": "Unmatched machine identifiers break asset joins.",
+    "industry": "manufacturing",
+    "population": "Belgian factory sensor readings",
+    "geographies": [
+      "BE"
+    ],
+    "publisher": "Datasuperiority synthetic fixtures",
+    "source": "Locally constructed fictional records; not an external catalogue",
+    "collection_method": "Deterministic teaching fixture",
+    "transformations": "None; generated directly",
+    "license": "CC0-1.0",
+    "license_evidence": "Fictional licence assertion for evaluator testing; actual distribution governed by repository terms",
+    "restrictions": [],
+    "units": {
+      "vibration": "mm/s"
+    },
+    "scope": "full",
+    "csv": "baseline.csv",
+    "tables": {
+      "reference": "reference.csv"
+    }
+  },
+  {
+    "id": "challenge",
+    "title": "Machine maintenance signal selection — relation challenge",
+    "description": "Unmatched machine identifiers break asset joins.",
+    "industry": "manufacturing",
+    "population": "Belgian factory sensor readings",
+    "geographies": [
+      "BE"
+    ],
+    "publisher": "Datasuperiority synthetic fixtures",
+    "source": "Locally constructed fictional records; not an external catalogue",
+    "collection_method": "Deterministic teaching fixture",
+    "transformations": "None; generated directly",
+    "license": "CC0-1.0",
+    "license_evidence": "Fictional licence assertion for evaluator testing; actual distribution governed by repository terms",
+    "restrictions": [],
+    "units": {
+      "vibration": "mm/s"
+    },
+    "scope": "full",
+    "csv": "challenge.csv",
+    "tables": {
+      "reference": "reference.csv"
+    }
+  },
+  {
+    "id": "unverified",
+    "title": "Machine maintenance signal selection — sample with unresolved reuse",
+    "description": "Unmatched machine identifiers break asset joins.",
+    "industry": "manufacturing",
+    "population": "Belgian factory sensor readings",
+    "geographies": [
+      "BE"
+    ],
+    "publisher": "Datasuperiority synthetic fixtures",
+    "source": "Locally constructed fictional records; not an external catalogue",
+    "collection_method": "Deterministic teaching fixture",
+    "transformations": "None; generated directly",
+    "license": "CC0-1.0",
+    "license_evidence": "Fictional licence assertion for evaluator testing; actual distribution governed by repository terms",
+    "restrictions": [
+      "Terms need human review"
+    ],
+    "units": {
+      "vibration": "mm/s"
+    },
+    "scope": "sample",
+    "csv": "baseline.csv",
+    "tables": {
+      "reference": "reference.csv"
+    }
+  }
+]

@@ -1,0 +1,4 @@
+record_id,event_date,available_date,prediction_date,temperature,station,measurement_unit
+1,2026-11-01,2026-11-01,2026-12-02,10,upstream,Celsius
+2,2026-11-16,2026-11-16,2026-12-02,11,downstream,Celsius
+3,2026-12-01,2026-12-01,2026-12-02,12,upstream,Celsius

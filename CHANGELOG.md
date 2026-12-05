@@ -1,0 +1,23 @@
+# 0.3.1 — source audit and reproducible release
+
+Fixed malformed-input acceptance, blank primary keys, ambiguous reference joins, inconsistent group whitespace, replay snapshot integrity, portable ZIP paths, review overwrites and stale bundle retention. Enforced exact scenario layouts and candidate sets. Added typed validation, 27 audit regression tests, an independent output checker, clean release builder, audit findings, plain-text source export and release manifest. Ignored generated reviewed outputs and ZIP files in source control. The original pilot fractions and gates remain unchanged.
+
+# 0.3.0 — seven standalone workflows
+
+Added seven synthetic scenarios, expected outcomes and deterministic fixture builder. Unified emitted-check summaries, dimensional counts and report percentages. Added visible gate reasons, explicit head/body markup, accessible table captions, responsive overflow and standalone preview exporter. Missing valid event dates now explicitly mark freshness unknown. Added scoring/date/workflow reproducibility tests. Preserved original pilot counts: Candidate D is 24/27 (88.89%), not 23/27. All current outputs regenerated; historical live-data smoke test remains labelled separately.
+
+# Changelog
+
+## 0.2.0 — 2026-12-05
+
+- Integrated guided requirements input, live Ireland catalogue discovery and retrieval evidence snapshots.
+- Added provenance evidence digests, licence conflict detection and append-only metadata review history.
+- Added per-field missingness, row-level units, foreign-key checks, coverage gaps and minimum group counts.
+- Added replay bundles and manifest verification; fixed deterministic check ordering on replay.
+- Added full free-version disclaimer, limited evaluation permissions, development statement and voluntary feedback guidance.
+- Expanded automated tests from 20 to 40; exercised live catalogue and public CSV access.
+- Added Windows demo launcher; Windows execution and browser visual QA remain unverified.
+
+## 0.1.0
+
+Initial local engineering preview.

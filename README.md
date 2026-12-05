@@ -110,7 +110,7 @@ The interface is a terminal workflow plus a browser-readable report. It is not a
 
 ## Quality, feedback and publication
 
-Run `python -m unittest discover -s tests -v`. Read `VALIDATION.md`, `ACCEPTANCE.md`, `LEARNING.md` and `FEEDBACK.md`. Bugs may remain despite passing tests. The project is supplied under the limited free evaluation permission in `EVALUATION-LICENSE.md`, not an open-source licence. Public distribution licensing, verified operator information and naming clearance remain publication decisions; no GitHub publication has occurred.
+Run `python -m unittest discover -s tests -v`. Read `VALIDATION.md`, `ACCEPTANCE.md`, `LEARNING.md` and `FEEDBACK.md`. Bugs may remain despite passing tests. The project is supplied under the limited free evaluation permission in `EVALUATION-LICENSE.md`, not an open-source licence. This repository is shared publicly for community evaluation under the included terms. Public availability is not legal clearance or production certification.
 
 ## Technical references
 

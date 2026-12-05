@@ -1,0 +1,150 @@
+[
+  {
+    "id": "ireland:79e1ae31-81f1-4339-9204-da691b721046",
+    "title": "Community Transport",
+    "description": "New Group Layer",
+    "tags": [
+      "Community",
+      "Facilities",
+      "SDCC",
+      "South Dublin",
+      "Transport",
+      "Transportation"
+    ],
+    "publisher": "South Dublin County Council",
+    "source": "https://data.gov.ie/dataset/community-transport1",
+    "license": "CC-BY-4.0",
+    "license_evidence": "",
+    "resources": [
+      {
+        "url": "https://data-sdublincoco.opendata.arcgis.com/maps/d6ee8361e4ab49a69fb13f27f3f481b8",
+        "format": "HTML",
+        "name": "ArcGIS Hub Dataset"
+      },
+      {
+        "url": "https://services1.arcgis.com/PxbTDTskGHCe4sv6/arcgis/rest/services/Community_Transport/FeatureServer",
+        "format": "ArcGIS GeoServices REST API",
+        "name": "ArcGIS GeoService"
+      }
+    ],
+    "retrieved_at": "2026-12-05T16:06:55.903059+00:00",
+    "scope": "unknown",
+    "evidence_note": "Publisher-supplied catalogue metadata. No geographic, licence-restriction or population assumptions added."
+  },
+  {
+    "id": "ireland:4ffc9fc9-79f7-4892-bc60-c3da0ba9175a",
+    "title": "Public Transportation Corridor",
+    "description": "-",
+    "tags": [
+      "Galway City Development Plan 2017-2023",
+      "dgitowns",
+      "specific objectives"
+    ],
+    "publisher": "Galway City Council",
+    "source": "https://data.gov.ie/dataset/public-transportation-corridor1",
+    "license": "CC-BY-4.0",
+    "license_evidence": "https://creativecommons.org/licenses/by/4.0/",
+    "resources": [
+      {
+        "url": "https://galway-city-council-opendata-galwaycityco.hub.arcgis.com/datasets/42c6e08ad2c8482394291c3bc396e092_13",
+        "format": "HTML",
+        "name": "ArcGIS Hub Dataset"
+      },
+      {
+        "url": "https://services-eu1.arcgis.com/Zmea819kt4Uu8kML/arcgis/rest/services/DevPlan2017_SpecificObjectives/FeatureServer/13",
+        "format": "ArcGIS GeoServices REST API",
+        "name": "ArcGIS GeoService"
+      },
+      {
+        "url": "https://galway-city-council-opendata-galwaycityco.hub.arcgis.com/api/download/v1/items/42c6e08ad2c8482394291c3bc396e092/csv?layers=13",
+        "format": "CSV",
+        "name": "CSV"
+      },
+      {
+        "url": "https://galway-city-council-opendata-galwaycityco.hub.arcgis.com/api/download/v1/items/42c6e08ad2c8482394291c3bc396e092/shapefile?layers=13",
+        "format": "ZIP",
+        "name": "Shapefile"
+      },
+      {
+        "url": "https://galway-city-council-opendata-galwaycityco.hub.arcgis.com/api/download/v1/items/42c6e08ad2c8482394291c3bc396e092/geojson?layers=13",
+        "format": "GeoJSON",
+        "name": "GeoJSON"
+      },
+      {
+        "url": "https://galway-city-council-opendata-galwaycityco.hub.arcgis.com/api/download/v1/items/42c6e08ad2c8482394291c3bc396e092/kml?layers=13",
+        "format": "KML",
+        "name": "KML"
+      }
+    ],
+    "retrieved_at": "2026-12-05T16:06:55.903059+00:00",
+    "scope": "unknown",
+    "evidence_note": "Publisher-supplied catalogue metadata. No geographic, licence-restriction or population assumptions added."
+  },
+  {
+    "id": "ireland:861a6ce1-3272-46df-a925-05f3baf330d8",
+    "title": "ETA06 - Transport Taxes",
+    "description": "Transport Taxes",
+    "tags": [
+      "ETA06",
+      "cso",
+      "environment-accounts"
+    ],
+    "publisher": "Central Statistics Office",
+    "source": "https://data.gov.ie/dataset/eta06-transport-taxes",
+    "license": "CC-BY-4.0",
+    "license_evidence": "https://creativecommons.org/licenses/by/4.0/",
+    "resources": [
+      {
+        "url": "https://ws.cso.ie/public/api.restful/PxStat.Data.Cube_API.ReadDataset/ETA06/CSV/1.0/en",
+        "format": "CSV",
+        "name": "Transport Taxes"
+      },
+      {
+        "url": "https://ws.cso.ie/public/api.restful/PxStat.Data.Cube_API.ReadDataset/ETA06/JSON-stat/1.0/en",
+        "format": "json-stat",
+        "name": "Transport Taxes"
+      },
+      {
+        "url": "https://ws.cso.ie/public/api.restful/PxStat.Data.Cube_API.ReadDataset/ETA06/PX/2013/en",
+        "format": "px",
+        "name": "Transport Taxes"
+      },
+      {
+        "url": "https://ws.cso.ie/public/api.restful/PxStat.Data.Cube_API.ReadDataset/ETA06/XLSX/2007/en",
+        "format": "XLSX",
+        "name": "Transport Taxes"
+      }
+    ],
+    "retrieved_at": "2026-12-05T16:06:55.903059+00:00",
+    "scope": "unknown",
+    "evidence_note": "Publisher-supplied catalogue metadata. No geographic, licence-restriction or population assumptions added."
+  },
+  {
+    "id": "ireland:3f07089d-0eae-4a9c-a50f-7afafef74ea1",
+    "title": "National Public Transport Gazetteer (NPTG)",
+    "description": "",
+    "tags": [
+      "geographical names",
+      "public transport"
+    ],
+    "publisher": "National Transport Authority",
+    "source": "https://data.gov.ie/dataset/national-public-transport-gazetteer-nptg",
+    "license": "CC-BY-4.0",
+    "license_evidence": "https://creativecommons.org/licenses/by/4.0/",
+    "resources": [
+      {
+        "url": "https://www.transportforireland.ie/transitData/Data/NPTG.xml",
+        "format": "XML",
+        "name": "NPTG"
+      },
+      {
+        "url": "https://www.transportforireland.ie/transitData/naptanschemaguide-2.5.pdf",
+        "format": "PDF",
+        "name": "NaPTAN and NPTG guidelines"
+      }
+    ],
+    "retrieved_at": "2026-12-05T16:06:55.903059+00:00",
+    "scope": "unknown",
+    "evidence_note": "Publisher-supplied catalogue metadata. No geographic, licence-restriction or population assumptions added."
+  }
+]

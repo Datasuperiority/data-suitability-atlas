@@ -1,0 +1,13 @@
+{
+  "baseline": {
+    "status": "meets_declared_checks"
+  },
+  "challenge": {
+    "status": "excluded",
+    "check": "fit.leakage",
+    "check_status": "fail"
+  },
+  "unverified": {
+    "status": "review_required"
+  }
+}

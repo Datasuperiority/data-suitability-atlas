@@ -1,0 +1,79 @@
+[
+  {
+    "id": "baseline",
+    "title": "Water sensor comparison for research — complete synthetic baseline",
+    "description": "A disallowed reuse identifier blocks the proposed research workflow.",
+    "industry": "environment",
+    "population": "Spanish synthetic water monitoring readings",
+    "geographies": [
+      "ES"
+    ],
+    "publisher": "Datasuperiority synthetic fixtures",
+    "source": "Locally constructed fictional records; not an external catalogue",
+    "collection_method": "Deterministic teaching fixture",
+    "transformations": "None; generated directly",
+    "license": "CC0-1.0",
+    "license_evidence": "Fictional licence assertion for evaluator testing; actual distribution governed by repository terms",
+    "restrictions": [],
+    "units": {
+      "temperature": "Celsius"
+    },
+    "scope": "full",
+    "csv": "baseline.csv",
+    "tables": {
+      "reference": "reference.csv"
+    }
+  },
+  {
+    "id": "challenge",
+    "title": "Water sensor comparison for research — licence challenge",
+    "description": "A disallowed reuse identifier blocks the proposed research workflow.",
+    "industry": "environment",
+    "population": "Spanish synthetic water monitoring readings",
+    "geographies": [
+      "ES"
+    ],
+    "publisher": "Datasuperiority synthetic fixtures",
+    "source": "Locally constructed fictional records; not an external catalogue",
+    "collection_method": "Deterministic teaching fixture",
+    "transformations": "None; generated directly",
+    "license": "CUSTOM-NO-REUSE",
+    "license_evidence": "Fictional licence assertion for evaluator testing; actual distribution governed by repository terms",
+    "restrictions": [],
+    "units": {
+      "temperature": "Celsius"
+    },
+    "scope": "full",
+    "csv": "challenge.csv",
+    "tables": {
+      "reference": "reference.csv"
+    }
+  },
+  {
+    "id": "unverified",
+    "title": "Water sensor comparison for research — sample with unresolved reuse",
+    "description": "A disallowed reuse identifier blocks the proposed research workflow.",
+    "industry": "environment",
+    "population": "Spanish synthetic water monitoring readings",
+    "geographies": [
+      "ES"
+    ],
+    "publisher": "Datasuperiority synthetic fixtures",
+    "source": "Locally constructed fictional records; not an external catalogue",
+    "collection_method": "Deterministic teaching fixture",
+    "transformations": "None; generated directly",
+    "license": "CC0-1.0",
+    "license_evidence": "Fictional licence assertion for evaluator testing; actual distribution governed by repository terms",
+    "restrictions": [
+      "Terms need human review"
+    ],
+    "units": {
+      "temperature": "Celsius"
+    },
+    "scope": "sample",
+    "csv": "baseline.csv",
+    "tables": {
+      "reference": "reference.csv"
+    }
+  }
+]

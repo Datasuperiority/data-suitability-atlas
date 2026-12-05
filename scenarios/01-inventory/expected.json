@@ -1,0 +1,13 @@
+{
+  "baseline": {
+    "status": "meets_declared_checks"
+  },
+  "challenge": {
+    "status": "excluded",
+    "check": "field_missing.quantity",
+    "check_status": "fail"
+  },
+  "unverified": {
+    "status": "review_required"
+  }
+}

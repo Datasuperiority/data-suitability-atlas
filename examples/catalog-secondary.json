@@ -1,0 +1,60 @@
+[
+  {
+    "title": "Candidate C \u2014 restricted reuse",
+    "description": "Fictional inventory demand forecasting teaching data",
+    "tags": [
+      "inventory",
+      "forecasting"
+    ],
+    "industry": "wholesale",
+    "population": "Dutch B2B wholesalers",
+    "geographies": [
+      "NL"
+    ],
+    "publisher": "Datasuperiority synthetic fixtures",
+    "source": "Bundled fictional fixture; no real businesses",
+    "collection_method": "Manually constructed teaching records",
+    "transformations": "None",
+    "license": "CUSTOM-NONCOMMERCIAL",
+    "license_evidence": "Fictional permission scenario for testing only",
+    "restrictions": [
+      "No commercial use"
+    ],
+    "units": {
+      "quantity": "units"
+    },
+    "scope": "full",
+    "csv": "data/complete.csv",
+    "id": "candidate-restricted",
+    "tables": {
+      "segments": "data/segments.csv"
+    }
+  },
+  {
+    "title": "Candidate D \u2014 incomplete evidence",
+    "description": "Fictional inventory demand forecasting teaching data",
+    "tags": [
+      "inventory",
+      "forecasting"
+    ],
+    "industry": "wholesale",
+    "population": "Dutch B2B wholesalers",
+    "geographies": [
+      "NL"
+    ],
+    "publisher": "Datasuperiority synthetic fixtures",
+    "source": "Bundled fictional fixture; no real businesses",
+    "transformations": "None",
+    "license": "CC0-1.0",
+    "restrictions": [],
+    "units": {
+      "quantity": "units"
+    },
+    "scope": "sample",
+    "csv": "data/complete.csv",
+    "id": "candidate-sample",
+    "tables": {
+      "segments": "data/segments.csv"
+    }
+  }
+]

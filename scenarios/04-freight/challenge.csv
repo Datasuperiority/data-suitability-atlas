@@ -1,0 +1,4 @@
+record_id,event_date,available_date,prediction_date,transit,route,measurement_unit
+1,2025-11-01,2026-11-01,2026-12-02,10,north,hours
+2,2025-11-16,2026-11-16,2026-12-02,11,south,hours
+3,2025-12-01,2026-12-01,2026-12-02,12,north,hours

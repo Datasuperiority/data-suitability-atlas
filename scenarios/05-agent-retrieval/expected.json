@@ -1,0 +1,13 @@
+{
+  "baseline": {
+    "status": "meets_declared_checks"
+  },
+  "challenge": {
+    "status": "review_required",
+    "check": "provenance.transformations",
+    "check_status": "unknown"
+  },
+  "unverified": {
+    "status": "review_required"
+  }
+}
