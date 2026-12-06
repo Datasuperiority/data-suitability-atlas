@@ -8,6 +8,7 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 from atlas import __version__
 from atlas.core import digest
+from atlas.notices import NOTICE
 from atlas.benchmarks import SCENARIO_NAMES, SCENARIO_FILES
 
 
@@ -27,6 +28,7 @@ class Links(HTMLParser):
 
 def check_report(path):
     report = json.loads(path.read_text(encoding='utf-8'))
+    require(report.get('project_notice') == NOTICE, 'Stale embedded project notice: ' + str(path))
     require(report['engine_version'] == __version__, 'Stale engine version: ' + str(path))
     require(report['requirements_sha256'] == digest(report['requirements']), 'Requirements hash mismatch')
     require(report['report_sha256'] == digest({k:v for k,v in report.items() if k != 'report_sha256'}), 'Report hash mismatch')
@@ -58,6 +60,8 @@ def check_report(path):
 
 
 def check(root=ROOT):
+    require((root / 'LICENSE').read_bytes() == (root / 'EVALUATION-LICENSE.md').read_bytes(), 'Licence mirror mismatch')
+    require((root / 'DISCLAIMER.md').read_text(encoding='utf-8') == '# Project notice\n\n' + NOTICE, 'Disclaimer and report notice differ')
     index = root / 'output/benchmarks/index.html'
     parser = Links(); parser.feed(index.read_text(encoding='utf-8'))
     require(set(parser.hrefs) == {name+'/report.html' for name in SCENARIO_NAMES}, 'Index links do not match seven scenarios')

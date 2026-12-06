@@ -13,4 +13,6 @@ Useful report:
 5. Redacted error output and whether it repeats.
 6. Suggested improvement and why it matters.
 
-Do not submit personal data, secrets, customer files, confidential business information or material you cannot lawfully share. Reports and replay bundles can contain complete source data; inspect before sending. Do not post exploitable vulnerabilities publicly. Request a private reporting route first. No warranty or support obligation is created by submitting feedback.
+Do not submit personal data, secrets, customer files, confidential business information or material you cannot lawfully share. Reports and replay bundles can contain complete source data; inspect before sending. Do not post exploitable vulnerabilities publicly. Email a minimal description to [legal@datasuperiority.com](mailto:legal@datasuperiority.com), following [SECURITY.md](SECURITY.md), before sending sensitive evidence. No warranty or support obligation is created by submitting feedback.
+
+For contribution permissions, read [CONTRIBUTING.md](CONTRIBUTING.md). Company details and correspondence privacy information appear in [LEGAL-NOTICE.md](LEGAL-NOTICE.md).

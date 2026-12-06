@@ -1,3 +1,7 @@
+# Documentation and notice revision — 2026-12-06.1
+
+Identified NOHADRA Holding BV and its legal contact. Expanded evaluation terms, warranty and liability provisions with mandatory-rights exceptions, Dutch-law wording and protection of earlier grants. Added legal, confidential reporting, contribution and third-party notices. Updated README and report notices. Engine version remains 0.3.1; check logic and gates are unchanged. Embedded notice changes affect report hashes, so retain the exact source commit for historical reproduction.
+
 # 0.3.1 — source audit and reproducible release
 
 Fixed malformed-input acceptance, blank primary keys, ambiguous reference joins, inconsistent group whitespace, replay snapshot integrity, portable ZIP paths, review overwrites and stale bundle retention. Enforced exact scenario layouts and candidate sets. Added typed validation, 27 audit regression tests, an independent output checker, clean release builder, audit findings, plain-text source export and release manifest. Ignored generated reviewed outputs and ZIP files in source control. The original pilot fractions and gates remain unchanged.

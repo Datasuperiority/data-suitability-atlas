@@ -73,3 +73,5 @@ Datasuperiority provides this version **free for internal evaluation, testing an
 For non-sensitive bugs, questions and suggestions, use [GitHub Issues](https://github.com/Datasuperiority/data-suitability-atlas/issues) and the [feedback guide](FEEDBACK.md). A small synthetic example makes a finding easier to reproduce. Never post confidential datasets, credentials or personal data.
 
 The project is source-available under its [evaluation licence](LICENSE), not an open-source licence grant. Results support review of declared requirements; they are not legal clearance, production certification or a guarantee of data suitability. Read the [disclaimer](DISCLAIMER.md) and [validation record](VALIDATION.md) before relying on an evaluation.
+
+Datasuperiority is a brand of **NOHADRA Holding BV**. Read the [legal notice](LEGAL-NOTICE.md) for company details and confidential contact, and the [licence](LICENSE) for the applicable evaluation-use boundaries.

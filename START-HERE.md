@@ -1,5 +1,9 @@
 # Start here — complete v0.3.1 evaluation package
 
+Before running or modifying the project, read [LICENSE](LICENSE), [DISCLAIMER.md](DISCLAIMER.md) and [LEGAL-NOTICE.md](LEGAL-NOTICE.md). Datasuperiority is a brand of NOHADRA Holding BV.
+
+The instructions below describe a complete evaluation ZIP made by the release builder. A GitHub source ZIP contains source and fixtures; run `python -m atlas benchmarks` to generate its reports.
+
 1. Extract the entire ZIP, keeping the folder structure.
 2. Open `output/benchmarks/index.html` for the seven workflows. No Python installation is needed to read the reports.
 3. For one portable HTML page, open `output/preview.html`.

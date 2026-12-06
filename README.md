@@ -4,7 +4,7 @@
 
 **Datasuperiority · Free community evaluation · v0.3.1**
 
-[Project presentation](PRESENTATION.md) · [Run the examples](#start-here) · [Scoring rules](SCORING.md) · [Give feedback](FEEDBACK.md)
+[Project presentation](PRESENTATION.md) · [Run the examples](#start-here) · [Licence](LICENSE) · [Legal contact](LEGAL-NOTICE.md) · [Give feedback](FEEDBACK.md)
 
 High-quality data still has to be the right data for the task. Data Suitability Atlas helps engineers and researchers evaluate candidate datasets against a declared business or research question, with visible evidence, explicit decision rules and reproducible reports.
 
@@ -23,6 +23,14 @@ The contribution is the connection: **a stated purpose → supplied evidence →
 | Excluded | At least one mandatory check fails, regardless of pass percentage |
 
 This is a free community evaluation release for learning, testing and optional feedback. It is not a production certification or an open-source licence grant. Datasuperiority is continuing to improve this project and develop further work for DATA and AI. Read [DISCLAIMER.md](DISCLAIMER.md), [EVALUATION-LICENSE.md](EVALUATION-LICENSE.md) and [VALIDATION.md](VALIDATION.md).
+
+## Evaluation terms and operator
+
+Datasuperiority is a brand of **NOHADRA Holding BV**, KVK **86505246**. Company details and legal/privacy contact: [LEGAL-NOTICE.md](LEGAL-NOTICE.md).
+
+Read [LICENSE](LICENSE) and [DISCLAIMER.md](DISCLAIMER.md) before exercising the evaluation permissions. This release is free for internal evaluation, testing and education. Production deployment, customer-facing hosting, resale and other uses outside the grant require a separate legal basis or written permission. GitHub platform rights and mandatory legal rights remain intact. These terms do not certify legal compliance or exclude liability that cannot lawfully be excluded.
+
+Terms revision **2026-12-06.1** applies prospectively to copies distributed with it; valid earlier grants remain unaffected. For confidential concerns use **legal@datasuperiority.com** and [SECURITY.md](SECURITY.md). Review [CONTRIBUTING.md](CONTRIBUTING.md) before contributing and [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md) for external material.
 
 ## Start here
 

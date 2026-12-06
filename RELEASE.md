@@ -31,3 +31,7 @@ The plain-text export and manifest are generated during release and ignored by G
 ## Scope
 
 Use the extracted source directory for `demo` and `benchmarks`; these commands require the bundled examples and scenarios. An installed engine alone can evaluate user-supplied files but does not contain those source-tree fixtures. The package remains under the existing free evaluation terms. Release generation does not perform legal clearance, publish a repository or validate browser appearance.
+
+## Terms and distribution checks
+
+Keep LICENSE, EVALUATION-LICENSE.md, DISCLAIMER.md, LEGAL-NOTICE.md, SECURITY.md, CONTRIBUTING.md and THIRD-PARTY-NOTICES.md in the distributed source package. The release builder includes root Markdown documents. The output checker verifies the licence mirrors and embedded report notice agree with the source documents. Retain the source commit with release records: notice-only revisions can change report hashes without changing evaluator logic. A previous recipient retains rights validly granted with their earlier copy.
