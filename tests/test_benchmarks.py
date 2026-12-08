@@ -1,10 +1,12 @@
 import copy
+import csv
 import json
+import shutil
 import tempfile
 import unittest
 from datetime import date
 from pathlib import Path
-from atlas.core import compare, load_catalogs, load_json, summarize, DIMENSIONS
+from atlas.core import compare, load_catalogs, load_json, summarize, DIMENSIONS, CALENDAR_DATE_NOTICE
 from atlas.__main__ import render
 from atlas.benchmarks import run
 ROOT=Path(__file__).resolve().parents[1]
@@ -38,6 +40,53 @@ class BenchmarkTests(unittest.TestCase):
   base=ROOT/'scenarios/07-water';r=compare(load_json(base/'requirements.json'),load_catalogs([base/'catalog.json']))
   c=next(x for x in r['results'] if x['id']=='challenge')
   self.assertGreater(c['score'],90);self.assertEqual(c['status'],'excluded')
+ def test_ml_baseline_contains_same_day_control(self):
+  base=ROOT/'scenarios/06-ml-leakage'
+  with (base/'baseline.csv').open(newline='') as f:rows=list(csv.DictReader(f))
+  controls=[row for row in rows if row['available_date']==row['prediction_date']]
+  self.assertEqual([row['record_id'] for row in controls],['3'])
+  self.assertEqual(controls[0]['available_date'],'2026-12-02')
+  report=compare(load_json(base/'requirements.json'),load_catalogs([base/'catalog.json']))
+  baseline=next(x for x in report['results'] if x['id']=='baseline')
+  self.assertEqual(baseline['status'],'meets_declared_checks')
+  self.assertEqual(next(c for c in baseline['checks'] if c['code']=='fit.leakage')['status'],'pass')
+ def test_ml_availability_before_same_and_after_prediction(self):
+  base=ROOT/'scenarios/06-ml-leakage';requirements=load_json(base/'requirements.json')
+  with (base/'baseline.csv').open(newline='') as f:
+   reader=csv.DictReader(f);columns=reader.fieldnames;original=list(reader)
+  cases=[('2026-12-01','pass','meets_declared_checks',0),
+         ('2026-12-02','pass','meets_declared_checks',0),
+         ('2026-12-03','fail','excluded',1)]
+  with tempfile.TemporaryDirectory() as td:
+   target=Path(td);shutil.copyfile(base/'reference.csv',target/'reference.csv')
+   item=copy.deepcopy(load_json(base/'catalog.json')[0]);item['csv']='control.csv'
+   for available,check_status,verdict,leakage_rows in cases:
+    with self.subTest(available_date=available):
+     rows=copy.deepcopy(original);rows[-1]['available_date']=available
+     with (target/'control.csv').open('w',newline='') as f:
+      writer=csv.DictWriter(f,fieldnames=columns);writer.writeheader();writer.writerows(rows)
+     result=compare(requirements,[(item,target,'control')])['results'][0]
+     check=next(c for c in result['checks'] if c['code']=='fit.leakage')
+     self.assertEqual(check['status'],check_status)
+     self.assertEqual(result['status'],verdict)
+     self.assertEqual(result['profile']['leakage_rows'],leakage_rows)
+     self.assertEqual(result['failures'],['fit.leakage'] if leakage_rows else [])
+ def test_ml_calendar_date_notice_is_visible_before_collapsed_checks(self):
+  base=ROOT/'scenarios/06-ml-leakage'
+  report=compare(load_json(base/'requirements.json'),load_catalogs([base/'catalog.json']))
+  for result in report['results']:
+   with self.subTest(candidate=result['id']):
+    check=next(c for c in result['checks'] if c['code']=='fit.leakage')
+    self.assertIn('Calendar dates only.',check['message'])
+    self.assertIn('before prediction within the same day',check['message'])
+    single=copy.deepcopy(report);single['results']=[result]
+    visible=render(single).split('<details>',1)[0]
+    self.assertIn(CALENDAR_DATE_NOTICE,visible)
+ def test_report_without_availability_rule_has_no_calendar_date_notice(self):
+  base=ROOT/'scenarios/06-ml-leakage';requirements=load_json(base/'requirements.json')
+  del requirements['available_field'];del requirements['prediction_field']
+  report=compare(requirements,load_catalogs([base/'catalog.json']))
+  self.assertNotIn('Calendar dates only.',render(report))
  def test_freshness_boundary_and_period_endpoints(self):
   base=ROOT/'scenarios/01-inventory';r=load_json(base/'requirements.json');items=load_catalogs([base/'catalog.json'])[:1]
   r['max_age_days']=4;self.assertEqual(compare(r,items)['results'][0]['status'],'meets_declared_checks')

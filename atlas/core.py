@@ -9,6 +9,8 @@ from . import __version__ as VERSION
 from .validation import validate_requirements, validate_item, validate_catalog, calendar_date
 from .extended import read_csv_snapshot, extra_checks, local_path
 PROVENANCE = ('publisher', 'source', 'collection_method', 'transformations')
+CALENDAR_DATE_NOTICE = ('Calendar dates only. A passing result does not establish whether the feature '
+                        'was available before prediction within the same day.')
 
 def digest(value):
     return hashlib.sha256(json.dumps(value, sort_keys=True, ensure_ascii=False, allow_nan=False).encode()).hexdigest()
@@ -203,7 +205,8 @@ def evaluate(item, base, r):
         if r.get('required_groups'):
             check('fit.groups', not p['missing_groups'], f'Missing required groups: {p["missing_groups"]}; presence does not establish representativeness')
         if r.get('available_field'):
-            check('fit.leakage', p['leakage_rows'] == 0 and p['date_errors'] == 0, f'Temporal leakage rows: {p["leakage_rows"]}; date errors: {p["date_errors"]}')
+            check('fit.leakage', p['leakage_rows'] == 0 and p['date_errors'] == 0,
+                  f'{CALENDAR_DATE_NOTICE} Temporal leakage rows: {p["leakage_rows"]}; date errors: {p["date_errors"]}')
     checks.extend(extra_checks(item, base, r, snapshot=snapshot, input_digests=input_digests))
     checks.sort(key=lambda c: c['code'])
     for c in checks: c['dimension'] = dimension(c['code'])

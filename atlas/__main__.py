@@ -3,7 +3,7 @@ import html
 import json
 import tempfile
 from pathlib import Path
-from .core import load_json, load_catalogs, discover, compare, VERSION
+from .core import load_json, load_catalogs, discover, compare, VERSION, CALENDAR_DATE_NOTICE
 
 def render(report):
     esc = lambda v: html.escape(str(v), quote=True)
@@ -13,7 +13,8 @@ def render(report):
         checks = ''.join(f'<tr><th scope="row">{esc(c["code"])}</th><td class="{esc(c["status"])}">{esc(c["status"])}</td><td>{esc(c["message"])}</td></tr>' for c in result['checks'])
         dims = ''.join(f'<tr><th scope="row">{esc(d["label"])}</th><td>{d["pass"]}/{d["total"]}</td><td>{d["fail"]}</td><td>{d["unknown"]}</td></tr>' for d in result['dimensions'].values())
         reason = 'Excluded by mandatory failures: ' + ', '.join(result['failures']) if result['failures'] else ('Review required for missing or unresolved evidence: ' + ', '.join(result['unknowns']) if result['unknowns'] else 'All configured checks passed; this is not certification.')
-        cards.append(f'<section><div class="tag">{esc(result["status"].replace("_", " "))}</div><h2>{esc(result["title"])}</h2><p><strong>{result["score"]:.2f}%</strong> · {counts["pass"]}/{counts["total"]} checks passed · {counts["fail"]} failed · {counts["unknown"]} unknown</p><p>{esc(reason)}</p><p>{esc(result["profile"].get("rows", "unknown"))} rows inspected</p><div class="table-wrap"><table><caption>Seven evaluation dimensions — zero checks means not assessed</caption><thead><tr><th scope="col">Dimension</th><th scope="col">Passed / total</th><th scope="col">Failed</th><th scope="col">Unknown</th></tr></thead><tbody>{dims}</tbody></table></div><details><summary>Inspect individual checks and evidence</summary><div class="table-wrap"><table><caption>Auditable check results</caption><thead><tr><th scope="col">Check</th><th scope="col">Result</th><th scope="col">Evidence</th></tr></thead><tbody>{checks}</tbody></table></div></details></section>')
+        temporal_notice = f'<p class="lead">{esc(CALENDAR_DATE_NOTICE)}</p>' if any(c['code'] == 'fit.leakage' for c in result['checks']) else ''
+        cards.append(f'<section><div class="tag">{esc(result["status"].replace("_", " "))}</div><h2>{esc(result["title"])}</h2><p><strong>{result["score"]:.2f}%</strong> · {counts["pass"]}/{counts["total"]} checks passed · {counts["fail"]} failed · {counts["unknown"]} unknown</p><p>{esc(reason)}</p>{temporal_notice}<p>{esc(result["profile"].get("rows", "unknown"))} rows inspected</p><div class="table-wrap"><table><caption>Seven evaluation dimensions — zero checks means not assessed</caption><thead><tr><th scope="col">Dimension</th><th scope="col">Passed / total</th><th scope="col">Failed</th><th scope="col">Unknown</th></tr></thead><tbody>{dims}</tbody></table></div><details><summary>Inspect individual checks and evidence</summary><div class="table-wrap"><table><caption>Auditable check results</caption><thead><tr><th scope="col">Check</th><th scope="col">Result</th><th scope="col">Evidence</th></tr></thead><tbody>{checks}</tbody></table></div></details></section>')
     limits = ''.join('<li>' + esc(x) + '</li>' for x in report['limitations'])
     from .notices import NOTICE
     notice_html = ''.join('<p>'+esc(paragraph)+'</p>' for paragraph in NOTICE.strip().split('\n\n'))

@@ -1,3 +1,9 @@
+# Calendar-date control and report clarification — 2026-12-08
+
+Added an explicit same-day availability control in record 3 of the ML baseline and retained it in the later-date challenge. Added regression coverage for before/same/after prediction dates and for the visible HTML scope notice. Results with `fit.leakage` now display “Calendar dates only” beside the verdict and in their JSON evidence message. The scenario notes explain why a same-day pass does not establish within-day ordering.
+
+The seven workflows, 21 candidate evaluations, date-comparison rule, scoring formula and gates are unchanged. Engine version remains 0.3.1; fixture and report-content changes affect hashes, so retain the exact source commit when reproducing an earlier evaluation.
+
 # Documentation and notice revision — 2026-12-06.1
 
 Identified NOHADRA Holding BV and its legal contact. Expanded evaluation terms, warranty and liability provisions with mandatory-rights exceptions, Dutch-law wording and protection of earlier grants. Added legal, confidential reporting, contribution and third-party notices. Updated README and report notices. Engine version remains 0.3.1; check logic and gates are unchanged. Embedded notice changes affect report hashes, so retain the exact source commit for historical reproduction.
