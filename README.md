@@ -1,12 +1,14 @@
 # Data Suitability Atlas
 
+**Dataset suitability evaluation for data engineering and machine learning.**
+
 ### Make the reasons behind your data choices visible.
 
 **Datasuperiority · Free community evaluation · v0.3.1**
 
-[Project presentation](PRESENTATION.md) · [Run the examples](#start-here) · [Licence](LICENSE) · [Legal contact](LEGAL-NOTICE.md) · [Give feedback](FEEDBACK.md)
+[Project presentation](PRESENTATION.md) · [Run the examples](#start-here) · [Seven workflows](#seven-standalone-problem-workflows) · [Licence](LICENSE) · [Legal contact](LEGAL-NOTICE.md) · [Give feedback](FEEDBACK.md)
 
-High-quality data still has to be the right data for the task. Data Suitability Atlas helps engineers and researchers evaluate candidate datasets against a declared business or research question, with visible evidence, explicit decision rules and reproducible reports.
+Data Suitability Atlas is a Python command-line tool for dataset selection and data quality evaluation, built by DataSuperiority for data engineers, ML engineers and researchers. It evaluates candidate CSV datasets against a declared business or research question, with visible evidence, explicit decision rules and reproducible HTML/JSON reports.
 
 **A high percentage cannot override a mandatory failure. Unresolved evidence remains visible.**
 
