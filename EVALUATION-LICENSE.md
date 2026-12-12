@@ -4,7 +4,7 @@ Terms revision: 2026-12-06.1.
 
 ## 1. Issuer and scope
 
-This licence is issued by NOHADRA Holding BV, operating under the Datasuperiority brand (the Licensor). Netherlands Chamber of Commerce (KVK): 86505246. Business address: Weegschaalstraat 3, 5632 CW Eindhoven, The Netherlands. Legal contact: legal@datasuperiority.com. See LEGAL-NOTICE.md for company and contact details.
+This licence is issued by NOHADRA Holding BV, operating under the Datasuperiority brand (the Licensor). Netherlands Chamber of Commerce (KVK): 86498177. Business address: Weegschaalstraat 3, 5632 CW Eindhoven, The Netherlands. Legal contact: legal@datasuperiority.com. See LEGAL-NOTICE.md for company and contact details.
 
 It covers original software, documentation and synthetic examples supplied with this revision only to the extent the Licensor owns or is authorised to license the relevant rights. It does not claim ownership of third-party material, user data or rights that do not legally subsist.
 

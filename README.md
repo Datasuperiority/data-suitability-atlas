@@ -28,7 +28,7 @@ This is a free community evaluation release for learning, testing and optional f
 
 ## Evaluation terms and operator
 
-Datasuperiority is a brand of **NOHADRA Holding BV**, KVK **86505246**. Company details and legal/privacy contact: [LEGAL-NOTICE.md](LEGAL-NOTICE.md).
+Datasuperiority is a brand of **NOHADRA Holding BV**, KVK **86498177**. Company details and legal/privacy contact: [LEGAL-NOTICE.md](LEGAL-NOTICE.md).
 
 Read [LICENSE](LICENSE) and [DISCLAIMER.md](DISCLAIMER.md) before exercising the evaluation permissions. This release is free for internal evaluation, testing and education. Production deployment, customer-facing hosting, resale and other uses outside the grant require a separate legal basis or written permission. GitHub platform rights and mandatory legal rights remain intact. These terms do not certify legal compliance or exclude liability that cannot lawfully be excluded.
 

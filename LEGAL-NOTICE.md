@@ -8,7 +8,7 @@ Revision: 2026-12-06.1.
 | Brand | Datasuperiority |
 | Legal operator and licence issuer | NOHADRA Holding BV |
 | Business and correspondence address | Weegschaalstraat 3, 5632 CW Eindhoven, The Netherlands |
-| Netherlands Chamber of Commerce (KVK) | 86505246 |
+| Netherlands Chamber of Commerce (KVK) | 86498177 |
 | VAT identification | NL863987369B01 |
 | Legal, privacy and confidential security contact | [legal@datasuperiority.com](mailto:legal@datasuperiority.com) |
 

@@ -1,6 +1,6 @@
 NOTICE = '''Data Suitability Atlas — FREE Community Evaluation Version
 
-Operator and terms. Datasuperiority is a brand of NOHADRA Holding BV, KVK 86505246. Business address: Weegschaalstraat 3, 5632 CW Eindhoven, The Netherlands. Legal and confidential reporting contact: legal@datasuperiority.com. Notice revision: 2026-12-06.1. Read LICENSE (also reproduced in EVALUATION-LICENSE.md) and LEGAL-NOTICE.md before exercising evaluation permissions. This notice explains limitations and does not expand the licence.
+Operator and terms. Datasuperiority is a brand of NOHADRA Holding BV, KVK 86498177. Business address: Weegschaalstraat 3, 5632 CW Eindhoven, The Netherlands. Legal and confidential reporting contact: legal@datasuperiority.com. Notice revision: 2026-12-06.1. Read LICENSE (also reproduced in EVALUATION-LICENSE.md) and LEGAL-NOTICE.md before exercising evaluation permissions. This notice explains limitations and does not expand the licence.
 
 Evaluation purpose. This version is provided without a fee for internal evaluation, testing and education under its licence. Those permissions do not authorise production deployment, customer-facing services or consequential operational decisions. Datasuperiority intends to improve this project and develop further work for the DATA and AI fields. No particular feature, release date, support response time or permanent maintenance is promised unless separately agreed or required by law.
 
